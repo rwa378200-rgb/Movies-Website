@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineVerse | Login</title>
+
+    <link rel="stylesheet" href="login.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+
+        <div class="logo">
+            <i class="fa-solid fa-play"></i>
+            <h2>Cine<span>Verse</span></h2>
+        </div>
+
+        <div class="nav-links">
+            <a href="index.html"><i class="fa-solid fa-house"></i> Home</a>
+            <a href="movies.html"><i class="fa-solid fa-film"></i> Movies</a>
+            <a href="series.html"><i class="fa-solid fa-tv"></i> Series</a>
+            <a href="mylist.html"><i class="fa-solid fa-bookmark"></i> My List</a>
+        </div>
+
+        <div class="nav-buttons">
+            <a href="login.html" class="login-btn">Login</a>
+            <a href="signup.html" class="signup-btn">Signup</a>
+        </div>
+
+    </nav>
+
+
+    <!-- Main Section -->
+    <main class="main-container">
+
+        <!-- Left Side -->
+        <section class="hero-section">
+
+            <div class="hero-content">
+
+                <div class="brand">
+                    <i class="fa-solid fa-play"></i>
+                    <h1>Cine<span>Verse</span></h1>
+                </div>
+
+                <p>
+                    Your Ultimate Destination<br>
+                    for Movies & Series
+                </p>
+
+                <div class="line"></div>
+
+            </div>
+
+            <div class="cinema-items">
+                <i class="fa-solid fa-film"></i>
+                <i class="fa-solid fa-clapperboard"></i>
+            </div>
+
+        </section>
+
+
+        <!-- Right Side -->
+        <section class="login-section">
+
+            <div class="login-card">
+
+                <div class="card-header">
+                    <h1>Welcome Back!</h1>
+                    <p>Log in to your CineVerse account</p>
+                </div>
+
+
+                <!-- Login Form -->
+                <form action="#" method="post">
+
+                    <div class="input-box">
+                        <i class="fa-solid fa-user"></i>
+                        <input type="email"
+                               placeholder="Email Address"
+                               required>
+                    </div>
+
+                    <div class="input-box">
+                        <i class="fa-solid fa-lock"></i>
+                        <input type="password"
+                               placeholder="Password"
+                               required>
+                        <i class="fa-regular fa-eye eye-icon"></i>
+                    </div>
+
+
+                    <div class="options">
+
+                        <label>
+                            <input type="checkbox">
+                            Remember Me
+                        </label>
+
+                        <a href="forgot-password.html">
+                            Forgot Password?
+                        </a>
+
+                    </div>
+
+
+                    <button type="submit" class="submit-btn">
+                        Log In <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+
+                </form>
+
+
+                <!-- Divider -->
+                <div class="divider">
+                    <span></span>
+                    <p>or</p>
+                    <span></span>
+                </div>
+
+
+                <!-- Social Login -->
+                <div class="social-login">
+
+                    <button class="social-btn">
+                        <i class="fa-brands fa-google google"></i>
+                        Continue with Google
+                    </button>
+                    <button class="social-btn">
+                        <i class="fa-brands fa-apple apple"></i>
+                        Continue with Apple
+                    </button>
+
+                </div>
+
+
+                <!-- Sign Up -->
+                <div class="signup-text">
+                    Don't have an account?
+                    <a href="signup.html">Sign Up</a>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+<script src="login.js"></script>
+</body>
+</html>
